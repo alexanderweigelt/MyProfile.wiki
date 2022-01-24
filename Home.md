@@ -9,12 +9,15 @@ I am a passionate web developer. Initially only as a hobby, I realised that I wa
 ### Knowledge & Skills
 
 **Skills**
+
     jQuery, JavaScript, Docker, Git, MySQL, CSS, Sass, Less, Responsive Webdesign, UI/UX Design, PHP, HTML, Composer, Codeception, CI + CD, Twig, Grunt, SEO (Onpage & Offpage)
 
 **CMS & eCommerce-Systeme**
+
     Drupal, TYPO3, Wordpress, Magento, Shopware
 
 **Tools**
+
     phpStorm, Photoshop, Altlassian Tools (JIRA, Confluence), GitLab, Sketch
 
 ***
