@@ -18,7 +18,3 @@ I am a passionate web developer. Initially only as a hobby, I realised that I wa
     phpStorm, Photoshop, Altlassian Tools (JIRA, Confluence), GitLab, Sketch
 
 ***
-
-* [XING](https://www.xing.com/profile/Alexander_Weigelt12)
-* [facebook](https://de-de.facebook.com/derAlexanderWeigelt)
-* [Mail](mailto:webdesign@alexander-weigelt.de)
